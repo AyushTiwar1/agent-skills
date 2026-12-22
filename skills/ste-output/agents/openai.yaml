@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simplified Technical English"
+  short_description: "Rewrite procedures in simplified technical English"
+  default_prompt: "Use $ste-output to rewrite this procedure and preserve its warnings."
