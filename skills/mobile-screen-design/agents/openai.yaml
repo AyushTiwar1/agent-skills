@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobile Screen Design"
+  short_description: "Design and verify mobile screens for real tasks"
+  default_prompt: "Use $mobile-screen-design to design a mobile ticket form and verify it with the keyboard open."
