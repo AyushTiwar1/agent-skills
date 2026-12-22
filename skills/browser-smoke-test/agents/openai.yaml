@@ -1,0 +1,4 @@
+interface:
+  display_name: "Browser Smoke Test"
+  short_description: "Verify critical web journeys in a real browser"
+  default_prompt: "Use $browser-smoke-test to verify the changed workflow on my preview deployment."
