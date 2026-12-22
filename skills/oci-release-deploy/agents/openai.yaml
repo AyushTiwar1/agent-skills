@@ -1,0 +1,4 @@
+interface:
+  display_name: "OCI Release Deployment"
+  short_description: "Package and verify Linux container releases"
+  default_prompt: "Use $oci-release-deploy to build a release bundle and check it on the test host."
