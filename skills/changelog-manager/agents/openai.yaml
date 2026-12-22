@@ -1,0 +1,4 @@
+interface:
+  display_name: "Changelog Manager"
+  short_description: "Write release notes from project changes"
+  default_prompt: "Use $changelog-manager to update the Unreleased section from the latest changes."
