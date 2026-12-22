@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Memory"
+  short_description: "Maintain shared project notes in Obsidian"
+  default_prompt: "Use $curate-project-memory to record our latest project decisions in the project vault."
