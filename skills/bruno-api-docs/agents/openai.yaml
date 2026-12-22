@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bruno API Docs"
+  short_description: "Sync Bruno requests with backend API routes"
+  default_prompt: "Use $bruno-api-docs to document the changed API routes in our Bruno collection."
