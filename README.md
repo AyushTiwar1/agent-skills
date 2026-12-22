@@ -1,10 +1,10 @@
 # Agent Skills
 
-Ten skills for Claude Code and Codex. Each folder under `skills/` contains `SKILL.md` with the workflow and `agents/openai.yaml` with its Codex display name and default prompt.
+Twelve skills for Claude Code and Codex. Each folder under `skills/` contains `SKILL.md` with the workflow and `agents/openai.yaml` with its Codex display name and default prompt.
 
 ## Install
 
-Install all ten skills for your user account in Claude Code and Codex.
+Install all twelve skills for your user account in Claude Code and Codex.
 
 ```sh
 npx skills add AyushTiwar1/agent-skills --skill '*' -g -a claude-code codex -y
@@ -33,8 +33,10 @@ npx skills update
 | [curate-project-memory](skills/curate-project-memory/SKILL.md) | Record decisions and share project context in a local Obsidian vault. |
 | [dispatch-agents](skills/dispatch-agents/SKILL.md) | Assign tasks to workers in separate Git worktrees, review changes, and merge when authorized. |
 | [frontend-seo](skills/frontend-seo/SKILL.md) | Audit and fix technical and on-page SEO for public frontend routes. |
+| [mobile-screen-design](skills/mobile-screen-design/SKILL.md) | Design mobile screens and verify touch, keyboard, and large-text behavior. |
 | [oci-release-deploy](skills/oci-release-deploy/SKILL.md) | Build and verify Linux amd64 container release bundles with an installer and Ansible. |
 | [pms-ticket-sync](skills/pms-ticket-sync/SKILL.md) | Prepare ticket imports from an exported ticket list, Git history, and release notes. |
+| [regression-debugging](skills/regression-debugging/SKILL.md) | Isolate a changed behavior and verify the fix against a control case. |
 | [ste-output](skills/ste-output/SKILL.md) | Rewrite technical instructions using ASD-STE100 Simplified Technical English conventions. |
 
 ## Requirements
@@ -43,7 +45,7 @@ Install Node.js with npm to use `npx`, and Git to work with a local checkout. Us
 
 ## Tests
 
-From the repository root, check that the CLI discovers all ten skills. This lists the skills without installing them.
+From the repository root, check that the CLI discovers all twelve skills. This lists the skills without installing them.
 
 ```sh
 npx skills add . --list
