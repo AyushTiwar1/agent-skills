@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend SEO"
+  short_description: "Review indexability and metadata on public pages"
+  default_prompt: "Use $frontend-seo to audit the public pages and verify the SEO fixes."
