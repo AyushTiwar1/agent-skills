@@ -1,0 +1,4 @@
+interface:
+  display_name: "Regression Debugging"
+  short_description: "Isolate application regressions and verify fixes"
+  default_prompt: "Use $regression-debugging to find why the report total changed and verify the fix."
