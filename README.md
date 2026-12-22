@@ -1,4 +1,4 @@
-# Independent Agent Skills
+# Agent Skills
 
 Eight instruction-based workflows for Codex and Claude Code. Some workflows require local tools, input files or a configured worker runtime.
 
@@ -6,9 +6,9 @@ Install from this checkout with Node.js:
 
     npx skills add . -g -a codex claude-code
 
-Install one workflow from GitHub after publication:
+Install one workflow from GitHub:
 
-    npx skills add AyushTiwar1/independent-agent-skills --skill frontend-seo -g
+    npx skills add AyushTiwar1/agent-skills --skill frontend-seo -g
 
 ## Skills
 
