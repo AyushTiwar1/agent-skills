@@ -1,10 +1,10 @@
 # Agent Skills
 
-Eight skills for Claude Code and Codex. Each folder under `skills/` contains `SKILL.md` with the workflow and `agents/openai.yaml` with its Codex display name and default prompt.
+Nine skills for Claude Code and Codex. Each folder under `skills/` contains `SKILL.md` with the workflow and `agents/openai.yaml` with its Codex display name and default prompt.
 
 ## Install
 
-Install all eight skills for your user account in Claude Code and Codex.
+Install all nine skills for your user account in Claude Code and Codex.
 
 ```sh
 npx skills add AyushTiwar1/agent-skills --skill '*' -g -a claude-code codex -y
@@ -28,6 +28,7 @@ npx skills update
 | --- | --- |
 | [bruno-api-docs](skills/bruno-api-docs/SKILL.md) | Generate and update Bruno OpenCollection YAML requests from backend routes and schemas. |
 | [changelog-manager](skills/changelog-manager/SKILL.md) | Maintain a project changelog in the Keep a Changelog format. |
+| [codegraph](skills/codegraph/SKILL.md) | Trace calls and dependencies and draw a graph with source references. |
 | [curate-project-memory](skills/curate-project-memory/SKILL.md) | Record decisions and share project context in a local Obsidian vault. |
 | [dispatch-agents](skills/dispatch-agents/SKILL.md) | Assign tasks to workers in separate Git worktrees, review changes, and merge when authorized. |
 | [frontend-seo](skills/frontend-seo/SKILL.md) | Audit and fix technical and on-page SEO for public frontend routes. |
@@ -41,7 +42,7 @@ Install Node.js with npm to use `npx`, and Git to work with a local checkout. Us
 
 ## Tests
 
-From the repository root, check that the CLI discovers all eight skills. This lists the skills without installing them.
+From the repository root, check that the CLI discovers all nine skills. This lists the skills without installing them.
 
 ```sh
 npx skills add . --list
