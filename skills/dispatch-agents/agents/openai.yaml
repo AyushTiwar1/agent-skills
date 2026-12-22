@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dispatch Agents"
+  short_description: "Coordinate coding workers in Git worktrees"
+  default_prompt: "Use $dispatch-agents to split this task across workers and review their changes."
