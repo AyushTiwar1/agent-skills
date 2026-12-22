@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codegraph"
+  short_description: "Trace code dependencies and map verified call paths"
+  default_prompt: "Use $codegraph to map this feature from its entry point and cite the source for each connection."
