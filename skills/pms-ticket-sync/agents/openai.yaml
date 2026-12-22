@@ -1,0 +1,4 @@
+interface:
+  display_name: "PMS Ticket Sync"
+  short_description: "Prepare ticket imports from Git and release notes"
+  default_prompt: "Use $pms-ticket-sync to prepare an import from this ticket export and changelog."
